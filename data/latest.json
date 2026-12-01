@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T05:13:02.640Z",
-  "totalCount": 9261,
-  "fetchedCount": 9261,
+  "generatedAt": "2026-12-01T13:07:18.013Z",
+  "totalCount": 9262,
+  "fetchedCount": 9262,
   "summary": {
     "uniqueCompanies": 444,
     "uniqueCountries": 49,
@@ -90,6 +90,17 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "수81-26-ND",
+        "INGR_KOR_NAME": "아이코트로킨라",
+        "ENTP_NAME": "(주)한국얀센",
+        "MNFCTR_NAME": "Janssen Pharmaceutica NV ",
+        "MNFCTR_PLACE": "Janssen Pharmaceuticalaan 3, B-2440 Geel, Belgium",
+        "MANUF_COUNTRY_CODE_NM": "벨기에",
+        "DMF_PERMIT_DATE": "2026-11-30",
+        "BIZRNO": "1208111440",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "수812-38-ND(1)",
         "INGR_KOR_NAME": "피네레논(미분화)",
@@ -297,17 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-11-26",
         "BIZRNO": "2148108333",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-211-J-2327",
-        "INGR_KOR_NAME": "아젤라산",
-        "ENTP_NAME": "파마라인(주)",
-        "MNFCTR_NAME": "Yangling Jitai Pharmaceutical Co., Ltd.",
-        "MNFCTR_PLACE": "No. 2 Xingyang Road, Yangling Demonstration Zone, Shaanxi Province, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148813077",
         "NOTICE_CODE": "별표1"
       }
     ]
@@ -74920,7 +74920,7 @@
       "INGR_KOR_NAME": "코데인인산염수화물",
       "ENTP_NAME": "삼응산업(주)",
       "MNFCTR_NAME": "Toprak Mahsulleri Ofisi Genel Müdürlüğü",
-      "MNFCTR_PLACE": "Kızılhöyük Mevkii Bolvadin, Afyonkarahisar, Türkiye",
+      "MNFCTR_PLACE": "Yenice Mahallesi 4. Çiftlikler Küme Evleri No: 16 Bolvadin Afyonkarahisar, Türkiye",
       "MANUF_COUNTRY_CODE_NM": null,
       "DMF_PERMIT_DATE": "2024-02-19",
       "BIZRNO": "2038149708",
@@ -101944,7 +101944,7 @@
     },
     {
       "DMF_PERMIT_NO": "2220-25-ND",
-      "INGR_KOR_NAME": "유파다시티닙",
+      "INGR_KOR_NAME": "유파다시티닙캄실산염",
       "ENTP_NAME": "이니스트에스티(주)",
       "MNFCTR_NAME": "이니스트에스티(주)",
       "MNFCTR_PLACE": "충청북도 청주시 흥덕구",
@@ -102183,6 +102183,17 @@
       "DMF_PERMIT_DATE": "2026-11-27",
       "BIZRNO": "2918102812",
       "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": "수81-26-ND",
+      "INGR_KOR_NAME": "아이코트로킨라",
+      "ENTP_NAME": "(주)한국얀센",
+      "MNFCTR_NAME": "Janssen Pharmaceutica NV ",
+      "MNFCTR_PLACE": "Janssen Pharmaceuticalaan 3, B-2440 Geel, Belgium",
+      "MANUF_COUNTRY_CODE_NM": "벨기에",
+      "DMF_PERMIT_DATE": "2026-11-30",
+      "BIZRNO": "1208111440",
+      "NOTICE_CODE": ""
     }
   ]
 }
