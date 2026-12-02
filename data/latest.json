@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T13:07:18.013Z",
-  "totalCount": 9262,
-  "fetchedCount": 9262,
+  "generatedAt": "2026-12-02T19:16:11.303Z",
+  "totalCount": 9268,
+  "fetchedCount": 9268,
   "summary": {
     "uniqueCompanies": 444,
     "uniqueCountries": 49,
@@ -24,11 +24,11 @@
       },
       {
         "name": "에이스바이오팜주식회사",
-        "count": 251
+        "count": 252
       },
       {
         "name": "대신무약(주)",
-        "count": 217
+        "count": 218
       },
       {
         "name": "화일약품(주)",
@@ -50,11 +50,11 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3769
+        "count": 3773
       },
       {
         "name": "중국",
-        "count": 2944
+        "count": 2947
       },
       {
         "name": "대한민국",
@@ -91,6 +91,83 @@
     ],
     "recent": [
       {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "클래리트로마이신",
+        "ENTP_NAME": "대신무약(주)",
+        "MNFCTR_NAME": "Synthimed Labs Private Limited",
+        "MNFCTR_PLACE": "Village Bhagwanpur, Barwala Road, Derabassi-140507, District S.A.S Nagar (Mohali), Punjab, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-02",
+        "BIZRNO": "2148189068",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "아스코르브산",
+        "ENTP_NAME": "주식회사펠릭스",
+        "MNFCTR_NAME": "CSPC WEISHENG PHARMACEUTICAL(SHIJIAZHUANG) CO., LTD.",
+        "MNFCTR_PLACE": "No. 898 Zhongshan East Road, High-Tech Industrial Development Zone, Shijiazhuang, Hebei Province, China. Post Code: 050035",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-02",
+        "BIZRNO": "2158744917",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "파모티딘",
+        "ENTP_NAME": "(주)에스지바이오켐",
+        "MNFCTR_NAME": "Kekule Pharma Limited",
+        "MNFCTR_PLACE": "Sy. No. 180/1 to 15, MIA, Khazipally, Khazipally(Village), Jinnaram(Mandal), Sangareddy(Dist.), Telangana State India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-02",
+        "BIZRNO": "1388130720",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "올메사르탄메독소밀",
+        "ENTP_NAME": "(주)팜피아",
+        "MNFCTR_NAME": "Chieron Active Ingredients Private Limited",
+        "MNFCTR_PLACE": "Sy. No. 69, Chandrapadiya Village, Vinjamur Mandal, SPSR Nellore District-524228, Andhra Pradesh, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-02",
+        "BIZRNO": "8138100574",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "니세르골린",
+        "ENTP_NAME": "(주)알에이치바이오팜",
+        "MNFCTR_NAME": "Jiangsu Hi-stone Pharmaceutical Co.,Ltd.",
+        "MNFCTR_PLACE": "Yaozhen Village, Zhitang Town, Changshu City, Jiangsu Province, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-02",
+        "BIZRNO": "3218701718",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수30-13-ND",
+        "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Zhejiang Haoge Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 518, High & New West 1st Road, Tongxiang Economic Development Zone, Tongxiag City, Jiaxing City, Zhejiang Province, P.R. China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-01",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": "신물질"
+      },
+      {
+        "DMF_PERMIT_NO": "20261201-131-H-478-15",
+        "INGR_KOR_NAME": "S-암로디핀베실산염2.5수화물",
+        "ENTP_NAME": "에이스바이오팜주식회사",
+        "MNFCTR_NAME": "PRUDENCE LIFECARE PVT. LTD.",
+        "MNFCTR_PLACE": "PLOT NO. - 6104/6, G.I.D.C. INDUSTRIAL ESTATE, ANKLESHWAR, DIST.-BHARUCH - 393 002, GUJARAT, INDIA",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-01",
+        "BIZRNO": "2148762038",
+        "NOTICE_CODE": "별표1"
+      },
+      {
         "DMF_PERMIT_NO": "수81-26-ND",
         "INGR_KOR_NAME": "아이코트로킨라",
         "ENTP_NAME": "(주)한국얀센",
@@ -99,7 +176,7 @@
         "MANUF_COUNTRY_CODE_NM": "벨기에",
         "DMF_PERMIT_DATE": "2026-11-30",
         "BIZRNO": "1208111440",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "수812-38-ND(1)",
@@ -229,83 +306,6 @@
         "MNFCTR_NAME": "Fermion Oy",
         "MNFCTR_PLACE": "Laaketehtaantie 2, Oulu, FI-90660 Finland",
         "MANUF_COUNTRY_CODE_NM": "핀란드",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148108333",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수434-59-ND(2)",
-        "INGR_KOR_NAME": "아고멜라틴",
-        "ENTP_NAME": "(주)파마피아",
-        "MNFCTR_NAME": "MSN Pharmachem Private Limited",
-        "MNFCTR_PLACE": "Plot No.: 182 to 186, 192-A, 193 to 197 & 212 / A,B,C,D, Phase-II, IDA Pashamylaram, Pashamylaram (Village), Patancheru (Mandal), Sangareddy District, Telangana, Pin code: 502 307, India.",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2158631491",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-209-J-2332",
-        "INGR_KOR_NAME": "덱스트로메토르판브롬화수소산염수화물",
-        "ENTP_NAME": "(주)국전",
-        "MNFCTR_NAME": "Qidong Dongyue Pharmaceutical Co., Ltd",
-        "MNFCTR_PLACE": "No.268 Shanghai Rd., Binjiang Fine Chemical Industry Zone, Qidong City, Jiangsu Province, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "1168701173",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-32-C-464-30",
-        "INGR_KOR_NAME": "아세트아미노펜",
-        "ENTP_NAME": "(주)파마피아",
-        "MNFCTR_NAME": "Novacyl (Wuxi) Pharmaceutical Co. Ltd.",
-        "MNFCTR_PLACE": "No 16 Guangshi Road, Meijing Village, Luoshe Town, Huishan District, Wuxi, 214185, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2158631491",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-30-A-416-29",
-        "INGR_KOR_NAME": "아목시실린나트륨,클라불란산칼륨",
-        "ENTP_NAME": "(주)펜믹스",
-        "MNFCTR_NAME": "Zhuhai United Laboratories Co., Ltd.",
-        "MNFCTR_PLACE": "No. 2428, Anji Road, Sanzao Town, Jinwan District, Zhuhai, Guangdong, 519040, P.R. China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "1058638896",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20220808-20-A-373-21(C)",
-        "INGR_KOR_NAME": "세파클러수화물",
-        "ENTP_NAME": "(주)필인터내셔널",
-        "MNFCTR_NAME": "China Union Chempharma (Suzhou) Co., Ltd.",
-        "MNFCTR_PLACE": "No. 6 Jinzi Road, Lili Town, Wujiang District, Suzhou City, Jiangsu Province, 215211, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2208156257",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-191-I-775-09",
-        "INGR_KOR_NAME": "아지트로마이신",
-        "ENTP_NAME": "뉴트레인노주식회사",
-        "MNFCTR_NAME": "HEC Pharm Co., Ltd",
-        "MNFCTR_PLACE": "No. 62, Binjiang Road, Yidu City, Hubei Province, P.R. China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "3208703765",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20260330-210-J-2140(B)",
-        "INGR_KOR_NAME": "클로르페니라민말레산염",
-        "ENTP_NAME": "(주)마성엘에스",
-        "MNFCTR_NAME": "Auro Laboratories Limited",
-        "MNFCTR_PLACE": "K-56 M.I.D.C., Tarapur, Thane 401506, Maharashtra State, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-11-26",
         "BIZRNO": "2148108333",
         "NOTICE_CODE": "별표1"
@@ -4514,17 +4514,6 @@
       "DMF_PERMIT_DATE": "2007-10-25",
       "BIZRNO": "2148108333",
       "NOTICE_CODE": "별표1"
-    },
-    {
-      "DMF_PERMIT_NO": "수4827-2-ND",
-      "INGR_KOR_NAME": "프로바트립탄",
-      "ENTP_NAME": "에스케이케미칼(주)",
-      "MNFCTR_NAME": "Aptuit(UK) Ltd",
-      "MNFCTR_PLACE": "150 Brook Drive, Milton Park, Abingdon, Oxfordshire, OX14 4SD, UK\r\n",
-      "MANUF_COUNTRY_CODE_NM": "영국",
-      "DMF_PERMIT_DATE": "2008-05-07",
-      "BIZRNO": "8468100915",
-      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "2578-1-ND",
@@ -40038,8 +40027,8 @@
       "DMF_PERMIT_NO": "수55-4-ND(1)",
       "INGR_KOR_NAME": "아픽사반",
       "ENTP_NAME": "(주)에스지바이오켐",
-      "MNFCTR_NAME": "Glenmark Life Sciences Limited",
-      "MNFCTR_PLACE": "Plot No 3109, GIDC Industrial Estate, Ankleshwar City: Ankleshwar-393 002, Dist: Bharuch, Gujarat state,  India",
+      "MNFCTR_NAME": "Alivus Life Sciences Limited",
+      "MNFCTR_PLACE": "Plot No. 3109-GIDC Industrial Estate ANKLESHWAR-393002 Dist. Bharuch, Gujarat, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2019-03-06",
       "BIZRNO": "1388130720",
@@ -41116,8 +41105,8 @@
       "DMF_PERMIT_NO": "수55-4-ND(2)",
       "INGR_KOR_NAME": "아픽사반",
       "ENTP_NAME": "에이징생명과학(주)",
-      "MNFCTR_NAME": "Glenmark Life Sciences Limited",
-      "MNFCTR_PLACE": "Plot No 3109, GIDC Industrial Estate, Ankleshwar City: Ankleshwar-393 002, Dist: Bharuch, Gujarat state,  India",
+      "MNFCTR_NAME": "Alivus Life Sciences Limited",
+      "MNFCTR_PLACE": "Plot No. 3109-GIDC Industrial Estate ANKLESHWAR-393002 Dist. Bharuch, Gujarat, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2019-05-15",
       "BIZRNO": "2148890579",
@@ -45835,8 +45824,8 @@
       "DMF_PERMIT_NO": "수172-1-ND(1)",
       "INGR_KOR_NAME": "리바록사반",
       "ENTP_NAME": "(주)우신라보타치",
-      "MNFCTR_NAME": "Pharmaceutical Works Polpharma S.A.",
-      "MNFCTR_PLACE": "19. Pelplinska Str, 83-200 Starogard Gdanski, Poland",
+      "MNFCTR_NAME": "Zakłady Farmaceutyczne Polpharma S.A.",
+      "MNFCTR_PLACE": "ul. Pelplińska 19, 83-200 Starogard Gdański, POLAND",
       "MANUF_COUNTRY_CODE_NM": "폴란드",
       "DMF_PERMIT_DATE": "2020-03-18",
       "BIZRNO": "1138649827",
@@ -74964,7 +74953,7 @@
       "INGR_KOR_NAME": "모르핀염산염수화물",
       "ENTP_NAME": "삼응산업(주)",
       "MNFCTR_NAME": "Toprak Mahsulleri Ofisi Genel Müdürlüğü",
-      "MNFCTR_PLACE": "Kızılhöyük Mevkii Bolvadin, Afyonkarahisar, Türkiye",
+      "MNFCTR_PLACE": "Yenice Mahallesi 4. Çiftlikler Küme Evleri No: 16 Bolvadin Afyonkarahisar, Türkiye",
       "MANUF_COUNTRY_CODE_NM": null,
       "DMF_PERMIT_DATE": "2024-02-22",
       "BIZRNO": "2038149708",
@@ -102193,6 +102182,83 @@
       "MANUF_COUNTRY_CODE_NM": "벨기에",
       "DMF_PERMIT_DATE": "2026-11-30",
       "BIZRNO": "1208111440",
+      "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": "20261201-131-H-478-15",
+      "INGR_KOR_NAME": "S-암로디핀베실산염2.5수화물",
+      "ENTP_NAME": "에이스바이오팜주식회사",
+      "MNFCTR_NAME": "PRUDENCE LIFECARE PVT. LTD.",
+      "MNFCTR_PLACE": "PLOT NO. - 6104/6, G.I.D.C. INDUSTRIAL ESTATE, ANKLESHWAR, DIST.-BHARUCH - 393 002, GUJARAT, INDIA",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-01",
+      "BIZRNO": "2148762038",
+      "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "수30-13-ND",
+      "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Zhejiang Haoge Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 518, High & New West 1st Road, Tongxiang Economic Development Zone, Tongxiag City, Jiaxing City, Zhejiang Province, P.R. China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-01",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "니세르골린",
+      "ENTP_NAME": "(주)알에이치바이오팜",
+      "MNFCTR_NAME": "Jiangsu Hi-stone Pharmaceutical Co.,Ltd.",
+      "MNFCTR_PLACE": "Yaozhen Village, Zhitang Town, Changshu City, Jiangsu Province, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-02",
+      "BIZRNO": "3218701718",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "올메사르탄메독소밀",
+      "ENTP_NAME": "(주)팜피아",
+      "MNFCTR_NAME": "Chieron Active Ingredients Private Limited",
+      "MNFCTR_PLACE": "Sy. No. 69, Chandrapadiya Village, Vinjamur Mandal, SPSR Nellore District-524228, Andhra Pradesh, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-02",
+      "BIZRNO": "8138100574",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "파모티딘",
+      "ENTP_NAME": "(주)에스지바이오켐",
+      "MNFCTR_NAME": "Kekule Pharma Limited",
+      "MNFCTR_PLACE": "Sy. No. 180/1 to 15, MIA, Khazipally, Khazipally(Village), Jinnaram(Mandal), Sangareddy(Dist.), Telangana State India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-02",
+      "BIZRNO": "1388130720",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "아스코르브산",
+      "ENTP_NAME": "주식회사펠릭스",
+      "MNFCTR_NAME": "CSPC WEISHENG PHARMACEUTICAL(SHIJIAZHUANG) CO., LTD.",
+      "MNFCTR_PLACE": "No. 898 Zhongshan East Road, High-Tech Industrial Development Zone, Shijiazhuang, Hebei Province, China. Post Code: 050035",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-02",
+      "BIZRNO": "2158744917",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "클래리트로마이신",
+      "ENTP_NAME": "대신무약(주)",
+      "MNFCTR_NAME": "Synthimed Labs Private Limited",
+      "MNFCTR_PLACE": "Village Bhagwanpur, Barwala Road, Derabassi-140507, District S.A.S Nagar (Mohali), Punjab, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-02",
+      "BIZRNO": "2148189068",
       "NOTICE_CODE": ""
     }
   ]
