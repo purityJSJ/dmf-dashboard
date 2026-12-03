@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T19:16:11.303Z",
-  "totalCount": 9268,
-  "fetchedCount": 9268,
+  "generatedAt": "2026-12-03T22:53:36.617Z",
+  "totalCount": 9271,
+  "fetchedCount": 9271,
   "summary": {
     "uniqueCompanies": 444,
     "uniqueCountries": 49,
@@ -28,7 +28,7 @@
       },
       {
         "name": "대신무약(주)",
-        "count": 218
+        "count": 217
       },
       {
         "name": "화일약품(주)",
@@ -50,11 +50,11 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3773
+        "count": 3776
       },
       {
         "name": "중국",
-        "count": 2947
+        "count": 2948
       },
       {
         "name": "대한민국",
@@ -82,7 +82,7 @@
       },
       {
         "name": "대만",
-        "count": 125
+        "count": 124
       },
       {
         "name": "프랑스",
@@ -91,7 +91,51 @@
     ],
     "recent": [
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20261203-211-J-2351",
+        "INGR_KOR_NAME": "사카로마이세스보울라르디균",
+        "ENTP_NAME": "주식회사반센 ",
+        "MNFCTR_NAME": "Sanzyme Biologics Private Limited",
+        "MNFCTR_PLACE": "Plot Nos. 19 to 22, Sy. No's.  321/1,11,12,13 & 276 & 277, Biotech Park, Phase-III, Genome Valley, Karakapatla(Village), Markook District – Siddipet, State – Telengana, 502281, India ",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-03",
+        "BIZRNO": "8318600766",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261203-209-J-2324",
+        "INGR_KOR_NAME": "탐스로신염산염",
+        "ENTP_NAME": "케미팜주식회사",
+        "MNFCTR_NAME": "EVEREST ORGANICS LIMITED",
+        "MNFCTR_PLACE": "AROOR VILLAGE, SADASIVAPET MANDAL, SANGAREDDY DISTRICT, PINCODE 502291, TELANGANA STATE, INDIA",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-03",
+        "BIZRNO": "1248724013",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수6191-1-ND(2)",
+        "INGR_KOR_NAME": "비베그론",
+        "ENTP_NAME": "(주)이큐바이오",
+        "MNFCTR_NAME": "Porton Pharma Solutions Ltd.",
+        "MNFCTR_PLACE": "1 Fine Chemical Zone, Chongqing Chemical Industry Park, Changshou, Chongqing 401221, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-03",
+        "BIZRNO": "4628702473",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수812-39-ND",
+        "INGR_KOR_NAME": "보노프라잔푸마르산염",
+        "ENTP_NAME": "엠피크코리아(주)",
+        "MNFCTR_NAME": "Neuland Laboratories Limited",
+        "MNFCTR_PLACE": "Unit-I, Sy. No. 347, 473, 474, 490/2, Veerabhadraswamy Temple Road, Bonthapally Village, Gummadidala Mandal, Sangareddy District-502313, Telangana State, India.",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-03",
+        "BIZRNO": "8748801320",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20050831-62-A-119-02(14)",
         "INGR_KOR_NAME": "클래리트로마이신",
         "ENTP_NAME": "대신무약(주)",
         "MNFCTR_NAME": "Synthimed Labs Private Limited",
@@ -99,10 +143,10 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-02",
         "BIZRNO": "2148189068",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20210427-211-J-802(4)",
         "INGR_KOR_NAME": "아스코르브산",
         "ENTP_NAME": "주식회사펠릭스",
         "MNFCTR_NAME": "CSPC WEISHENG PHARMACEUTICAL(SHIJIAZHUANG) CO., LTD.",
@@ -110,10 +154,10 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-02",
         "BIZRNO": "2158744917",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20200831-67-B-431-13(A)",
         "INGR_KOR_NAME": "파모티딘",
         "ENTP_NAME": "(주)에스지바이오켐",
         "MNFCTR_NAME": "Kekule Pharma Limited",
@@ -121,10 +165,10 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-02",
         "BIZRNO": "1388130720",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "3595-1-ND(B)",
         "INGR_KOR_NAME": "올메사르탄메독소밀",
         "ENTP_NAME": "(주)팜피아",
         "MNFCTR_NAME": "Chieron Active Ingredients Private Limited",
@@ -132,10 +176,10 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-02",
         "BIZRNO": "8138100574",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20261202-209-J-2337",
         "INGR_KOR_NAME": "니세르골린",
         "ENTP_NAME": "(주)알에이치바이오팜",
         "MNFCTR_NAME": "Jiangsu Hi-stone Pharmaceutical Co.,Ltd.",
@@ -143,7 +187,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-02",
         "BIZRNO": "3218701718",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "수30-13-ND",
@@ -265,50 +309,6 @@
         "DMF_PERMIT_DATE": "2026-11-26",
         "BIZRNO": "2148880203",
         "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20241223-211-J-1734(1)",
-        "INGR_KOR_NAME": "포도당일수화물",
-        "ENTP_NAME": "아이엠씨디코리아주식회사",
-        "MNFCTR_NAME": "Roquette Freres",
-        "MNFCTR_PLACE": "1 Rue de la haute Loge, 62136 LESTREM, France",
-        "MANUF_COUNTRY_CODE_NM": "프랑스",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2138634148",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수21-41-ND",
-        "INGR_KOR_NAME": "터제파타이드",
-        "ENTP_NAME": "이성인터내쇼날(주)",
-        "MNFCTR_NAME": "Alembic Pharmaceuticals Limited (API Division-II)",
-        "MNFCTR_PLACE": "Survey No. 144P1, 144P2 144P3, 145P, 137, 138, 139, 140, Panelav, Tal-Halol, Dist.-Panchmahal 389350, Gujarat State, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148880203",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20050831-40-C-142-04(3)",
-        "INGR_KOR_NAME": "세티리진염산염",
-        "ENTP_NAME": "엠피크코리아(주)",
-        "MNFCTR_NAME": "Glochem Industries Private Limited",
-        "MNFCTR_PLACE": "Sy. No. 174 to 176, IDA, Bollaram, Jinnaram Mandal, Sangareddy District, Telangana State, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "8748801320",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-209-J-2333",
-        "INGR_KOR_NAME": "메토트렉세이트",
-        "ENTP_NAME": "(주)마성엘에스",
-        "MNFCTR_NAME": "Fermion Oy",
-        "MNFCTR_PLACE": "Laaketehtaantie 2, Oulu, FI-90660 Finland",
-        "MANUF_COUNTRY_CODE_NM": "핀란드",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148108333",
-        "NOTICE_CODE": "별표1"
       }
     ]
   },
@@ -10608,17 +10608,6 @@
       "DMF_PERMIT_DATE": "2011-08-05",
       "BIZRNO": "1328101004",
       "NOTICE_CODE": "기타"
-    },
-    {
-      "DMF_PERMIT_NO": "20080228-81-D-61-03(1)",
-      "INGR_KOR_NAME": "메토카르바몰",
-      "ENTP_NAME": "대신무약(주)",
-      "MNFCTR_NAME": "Chunghwa Chemical Synthesis & Biotech Co., Ltd",
-      "MNFCTR_PLACE": "No.1, Tung-Hsing St., Shu-Lin, New Taipei City 23850, Taiwan",
-      "MANUF_COUNTRY_CODE_NM": "대만",
-      "DMF_PERMIT_DATE": "2011-08-05",
-      "BIZRNO": "2148189068",
-      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "20050831-19-A-11-02(3)",
@@ -44746,7 +44735,7 @@
       "DMF_PERMIT_NO": "20080627-91-E-63-03(2)",
       "INGR_KOR_NAME": "토브라마이신",
       "ENTP_NAME": "유니메드제약(주)",
-      "MNFCTR_NAME": "TEVA Pharmaceutical Works co.ltd.",
+      "MNFCTR_NAME": "TAPI Hungary Industries Ltd.",
       "MNFCTR_PLACE": "Pallagi Street 13 4042 Debrecen",
       "MANUF_COUNTRY_CODE_NM": "헝가리",
       "DMF_PERMIT_DATE": "2020-01-13",
@@ -47515,7 +47504,7 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": "20130510-47-B-349-18(2)",
+      "DMF_PERMIT_NO": "20130510-47-B-349-18(A)",
       "INGR_KOR_NAME": "온단세트론",
       "ENTP_NAME": "성이바이오(주)",
       "MNFCTR_NAME": "HIKAL Ltd.",
@@ -54800,8 +54789,8 @@
       "DMF_PERMIT_NO": "20210412-209-J-577",
       "INGR_KOR_NAME": "칼시트리올",
       "ENTP_NAME": "파미래주식회사",
-      "MNFCTR_NAME": "Formosa Laboratories, Inc.",
-      "MNFCTR_PLACE": "36 Hoping Street, Louchu, Taoyuan 33842, Taiwan",
+      "MNFCTR_NAME": "Formosa Laboratories, Inc. Louchu Plant ",
+      "MNFCTR_PLACE": "36 Heping St., Luzhu Dist., Taoyuan 338002, Taiwan",
       "MANUF_COUNTRY_CODE_NM": "대만",
       "DMF_PERMIT_DATE": "2021-04-12",
       "BIZRNO": "1208617487",
@@ -68957,8 +68946,8 @@
       "DMF_PERMIT_NO": "20221222-181-I-649-08",
       "INGR_KOR_NAME": "에스트라디올반수화물",
       "ENTP_NAME": "(주)나르샤팜",
-      "MNFCTR_NAME": "Symbiotec Pharmalab Private Limited",
-      "MNFCTR_PLACE": "Plot No: 5, 6, 7 & 8, Special Economic Zone, Phase-II, Pharma zone, Pithampur, Dist. Dhar – 454 774(M.P), India",
+      "MNFCTR_NAME": "Symbiotec Pharmalab Limited",
+      "MNFCTR_PLACE": "Plot No: 5, 6, 7 & 8, Special Economic Zone, Phase-II, Pharma zone, Pithampur, Dist. Dhar - 454 774(M.P), India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2022-12-22",
       "BIZRNO": "6278100293",
@@ -74501,8 +74490,8 @@
       "DMF_PERMIT_NO": "수936-1-ND",
       "INGR_KOR_NAME": "풀베스트란트",
       "ENTP_NAME": "(주)삼풍파인켐",
-      "MNFCTR_NAME": "Sinopep-Allsino Biopharmaceutical Co.,LTD",
-      "MNFCTR_PLACE": "No. 28, Linpu Road, Economic & Technological Development Zone, Lianyungang, Jiangsu Province, 222000, China",
+      "MNFCTR_NAME": "Sinopep-Allsino Biopharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 28, Linpu Road, Economic & Technological Development Zone, Lianyungang, Jiangsu Province, 222069, China",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2024-01-23",
       "BIZRNO": "6148600803",
@@ -102207,7 +102196,7 @@
       "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20261202-209-J-2337",
       "INGR_KOR_NAME": "니세르골린",
       "ENTP_NAME": "(주)알에이치바이오팜",
       "MNFCTR_NAME": "Jiangsu Hi-stone Pharmaceutical Co.,Ltd.",
@@ -102215,10 +102204,10 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-02",
       "BIZRNO": "3218701718",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "3595-1-ND(B)",
       "INGR_KOR_NAME": "올메사르탄메독소밀",
       "ENTP_NAME": "(주)팜피아",
       "MNFCTR_NAME": "Chieron Active Ingredients Private Limited",
@@ -102226,10 +102215,10 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-02",
       "BIZRNO": "8138100574",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20200831-67-B-431-13(A)",
       "INGR_KOR_NAME": "파모티딘",
       "ENTP_NAME": "(주)에스지바이오켐",
       "MNFCTR_NAME": "Kekule Pharma Limited",
@@ -102237,10 +102226,10 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-02",
       "BIZRNO": "1388130720",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20210427-211-J-802(4)",
       "INGR_KOR_NAME": "아스코르브산",
       "ENTP_NAME": "주식회사펠릭스",
       "MNFCTR_NAME": "CSPC WEISHENG PHARMACEUTICAL(SHIJIAZHUANG) CO., LTD.",
@@ -102248,10 +102237,10 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-02",
       "BIZRNO": "2158744917",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20050831-62-A-119-02(14)",
       "INGR_KOR_NAME": "클래리트로마이신",
       "ENTP_NAME": "대신무약(주)",
       "MNFCTR_NAME": "Synthimed Labs Private Limited",
@@ -102259,6 +102248,50 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-02",
       "BIZRNO": "2148189068",
+      "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "수812-39-ND",
+      "INGR_KOR_NAME": "보노프라잔푸마르산염",
+      "ENTP_NAME": "엠피크코리아(주)",
+      "MNFCTR_NAME": "Neuland Laboratories Limited",
+      "MNFCTR_PLACE": "Unit-I, Sy. No. 347, 473, 474, 490/2, Veerabhadraswamy Temple Road, Bonthapally Village, Gummadidala Mandal, Sangareddy District-502313, Telangana State, India.",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-03",
+      "BIZRNO": "8748801320",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "수6191-1-ND(2)",
+      "INGR_KOR_NAME": "비베그론",
+      "ENTP_NAME": "(주)이큐바이오",
+      "MNFCTR_NAME": "Porton Pharma Solutions Ltd.",
+      "MNFCTR_PLACE": "1 Fine Chemical Zone, Chongqing Chemical Industry Park, Changshou, Chongqing 401221, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-03",
+      "BIZRNO": "4628702473",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261203-209-J-2324",
+      "INGR_KOR_NAME": "탐스로신염산염",
+      "ENTP_NAME": "케미팜주식회사",
+      "MNFCTR_NAME": "EVEREST ORGANICS LIMITED",
+      "MNFCTR_PLACE": "AROOR VILLAGE, SADASIVAPET MANDAL, SANGAREDDY DISTRICT, PINCODE 502291, TELANGANA STATE, INDIA",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-03",
+      "BIZRNO": "1248724013",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261203-211-J-2351",
+      "INGR_KOR_NAME": "사카로마이세스보울라르디균",
+      "ENTP_NAME": "주식회사반센 ",
+      "MNFCTR_NAME": "Sanzyme Biologics Private Limited",
+      "MNFCTR_PLACE": "Plot Nos. 19 to 22, Sy. No's.  321/1,11,12,13 & 276 & 277, Biotech Park, Phase-III, Genome Valley, Karakapatla(Village), Markook District – Siddipet, State – Telengana, 502281, India ",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-03",
+      "BIZRNO": "8318600766",
       "NOTICE_CODE": ""
     }
   ]
