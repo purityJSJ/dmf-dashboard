@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T12:06:20.657Z",
-  "totalCount": 9271,
-  "fetchedCount": 9271,
+  "generatedAt": "2026-12-05T05:16:07.443Z",
+  "totalCount": 9268,
+  "fetchedCount": 9268,
   "summary": {
     "uniqueCompanies": 444,
     "uniqueCountries": 49,
@@ -16,7 +16,7 @@
       },
       {
         "name": "에이징생명과학(주)",
-        "count": 287
+        "count": 286
       },
       {
         "name": "(주)국전",
@@ -50,7 +50,7 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3776
+        "count": 3774
       },
       {
         "name": "중국",
@@ -66,7 +66,7 @@
       },
       {
         "name": "스페인",
-        "count": 252
+        "count": 251
       },
       {
         "name": "독일",
@@ -99,7 +99,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "8318600766",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20261203-209-J-2324",
@@ -110,7 +110,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "1248724013",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "수6191-1-ND(2)",
@@ -121,7 +121,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "4628702473",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "수812-39-ND",
@@ -132,7 +132,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "8748801320",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "20050831-62-A-119-02(14)",
@@ -1351,7 +1351,7 @@
       "DMF_PERMIT_NO": "20050831-41-C-46-03",
       "INGR_KOR_NAME": "슈도에페드린염산염",
       "ENTP_NAME": "(주)국전",
-      "MNFCTR_NAME": "Malladi Drug & Pharmaceuticals Limited",
+      "MNFCTR_NAME": "Malladi Drugs & Pharmaceuticals Limited",
       "MNFCTR_PLACE": "7B&7C, SIPCOT Industrial Complex, Ranipet-632 403, Ranipet District, Tamil Nadu, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2005-08-31",
@@ -14761,7 +14761,7 @@
       "INGR_KOR_NAME": "아세클로페낙",
       "ENTP_NAME": "성우화학(주)",
       "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co.,Ltd",
-      "MNFCTR_PLACE": "Jiangxi Fengxin Industrial Park, Fengxin, 330700, Jiangxi Province,P.R China",
+      "MNFCTR_PLACE": "No. 699, Changle Avenue, Jiangxi Fengxin Industrial Park, Fengxin County, 330700, Yichun City, Jiangxi Province, China",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2012-09-05",
       "BIZRNO": "1248191048",
@@ -16576,7 +16576,7 @@
       "INGR_KOR_NAME": "아세클로페낙",
       "ENTP_NAME": "대신무약(주)",
       "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co.,Ltd",
-      "MNFCTR_PLACE": "Jiangxi Fengxin Industrial Park, Fengxin, 330700, Jiangxi Province, P.R. China\r\n",
+      "MNFCTR_PLACE": "No. 699, Changle Avenue, Jiangxi Fengxin Industrial Park, Fengxin County, 330700, Yichun City, Jiangxi Province, China",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2013-01-04",
       "BIZRNO": "2148189068",
@@ -24188,7 +24188,7 @@
       "INGR_KOR_NAME": "아세클로페낙",
       "ENTP_NAME": "(주)파마피아",
       "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co.,Ltd",
-      "MNFCTR_PLACE": "Jiangxi Fengxin Industrial Park, Fengxin, 330700, Jiangxi Province, China",
+      "MNFCTR_PLACE": "No. 699, Changle Avenue, Jiangxi Fengxin Industrial Park, Fengxin County, 330700, Yichun City, Jiangxi Province, China",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2014-09-12",
       "BIZRNO": "2158631491",
@@ -26591,17 +26591,6 @@
       "DMF_PERMIT_DATE": "2015-07-23",
       "BIZRNO": "1058529537",
       "NOTICE_CODE": "신물질"
-    },
-    {
-      "DMF_PERMIT_NO": "20150723-23-A-309-15",
-      "INGR_KOR_NAME": "세프라딘",
-      "ENTP_NAME": "에이징생명과학(주)",
-      "MNFCTR_NAME": "Centrient Pharmaceuticals Spain S.A. ",
-      "MNFCTR_PLACE": "Pol. Ind. Urvasa, c/Ripolles, 2, 08130 SANTA PERPETUA DE MOGODA(Barcelona), Spain",
-      "MANUF_COUNTRY_CODE_NM": "스페인",
-      "DMF_PERMIT_DATE": "2015-07-23",
-      "BIZRNO": "2148890579",
-      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "수5282-5-ND",
@@ -73101,17 +73090,6 @@
       "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": "20061031-68-A-193-08(4)",
-      "INGR_KOR_NAME": "파클리탁셀",
-      "ENTP_NAME": "(주)경보제약",
-      "MNFCTR_NAME": "Fresenius Kabi Oncology Limited",
-      "MNFCTR_PLACE": "D-35, industrial Area, Kalyani, Nadia, West Bengal-741 235, INDIA",
-      "MANUF_COUNTRY_CODE_NM": "인도",
-      "DMF_PERMIT_DATE": "2023-10-27",
-      "BIZRNO": "3128104567",
-      "NOTICE_CODE": "별표1"
-    },
-    {
       "DMF_PERMIT_NO": "20231030-209-J-1559",
       "INGR_KOR_NAME": "모사프리드시트르산염수화물",
       "ENTP_NAME": "명문바이오(주)",
@@ -79745,17 +79723,6 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": "수21-10-ND(9)",
-      "INGR_KOR_NAME": "엠파글리플로진",
-      "ENTP_NAME": "(주)경보제약",
-      "MNFCTR_NAME": "Honour Lab Limited(Unit-III)",
-      "MNFCTR_PLACE": "Plot No.4, Hetero Infrastructure SEZ Ltd., N. Narasapuram Village, Nakkapalli Mandal, Anakapalli District, Andhra Pradesh, India",
-      "MANUF_COUNTRY_CODE_NM": "인도",
-      "DMF_PERMIT_DATE": "2024-12-16",
-      "BIZRNO": "3128104567",
-      "NOTICE_CODE": "신물질"
-    },
-    {
       "DMF_PERMIT_NO": "20241216-210-J-1732",
       "INGR_KOR_NAME": "리라글루티드",
       "ENTP_NAME": "에이스바이오팜주식회사",
@@ -84984,8 +84951,8 @@
       "DMF_PERMIT_NO": "20151218-30-A-314-21(C)",
       "INGR_KOR_NAME": "아목시실린수화물",
       "ENTP_NAME": "이니스트팜(주)",
-      "MNFCTR_NAME": "The United Laboratoried(Inner Mongolia)Co.,Ltd",
-      "MNFCTR_PLACE": "Bayannaoer Economy & Technology Park, Inner Mongolia, P.R. China",
+      "MNFCTR_NAME": "The United Laboratories (Inner Mongolia) Co., Ltd",
+      "MNFCTR_PLACE": "Economy&Technology Park, Bayannaoer City, Inner Mongolia, China",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2025-04-21",
       "BIZRNO": "1188115730",
@@ -102259,7 +102226,7 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-03",
       "BIZRNO": "8748801320",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "수6191-1-ND(2)",
@@ -102270,7 +102237,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-03",
       "BIZRNO": "4628702473",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "20261203-209-J-2324",
@@ -102281,7 +102248,7 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-03",
       "BIZRNO": "1248724013",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "20261203-211-J-2351",
@@ -102292,7 +102259,7 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-03",
       "BIZRNO": "8318600766",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     }
   ]
 }
