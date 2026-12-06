@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T05:16:07.443Z",
-  "totalCount": 9268,
-  "fetchedCount": 9268,
+  "generatedAt": "2026-12-06T04:54:23.647Z",
+  "totalCount": 9270,
+  "fetchedCount": 9270,
   "summary": {
-    "uniqueCompanies": 444,
+    "uniqueCompanies": 445,
     "uniqueCountries": 49,
     "topCompanies": [
       {
@@ -12,7 +12,7 @@
       },
       {
         "name": "(주)파마피아",
-        "count": 390
+        "count": 391
       },
       {
         "name": "에이징생명과학(주)",
@@ -36,7 +36,7 @@
       },
       {
         "name": "(주)마성엘에스",
-        "count": 182
+        "count": 181
       },
       {
         "name": "성우화학(주)",
@@ -54,7 +54,7 @@
       },
       {
         "name": "중국",
-        "count": 2948
+        "count": 2950
       },
       {
         "name": "대한민국",
@@ -90,6 +90,28 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "20261204-0--12412-13",
+        "INGR_KOR_NAME": "사르포그렐레이트염산염",
+        "ENTP_NAME": "(주)파마피아",
+        "MNFCTR_NAME": "Minsheng Group Shaoxing Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No.315 Tanggong Road, Paojiang Industrial Zone, Shaoxing City, Zhejiang Province",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-04",
+        "BIZRNO": "2158631491",
+        "NOTICE_CODE": "별표1"
+      },
+      {
+        "DMF_PERMIT_NO": "20261204-0--12411-14",
+        "INGR_KOR_NAME": "쿠에티아핀푸마르산염",
+        "ENTP_NAME": "(주)휴시드",
+        "MNFCTR_NAME": "Zenji Pharmaceuticals (Rizhao) Ltd.",
+        "MNFCTR_PLACE": "No.99, Kaohsiung Road, Rizhao, Shandong, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-04",
+        "BIZRNO": "2158676130",
+        "NOTICE_CODE": "별표1"
+      },
       {
         "DMF_PERMIT_NO": "20261203-211-J-2351",
         "INGR_KOR_NAME": "사카로마이세스보울라르디균",
@@ -286,28 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-11-26",
         "BIZRNO": "2148890579",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20110630-62-A-247-18(15)",
-        "INGR_KOR_NAME": "클래리트로마이신",
-        "ENTP_NAME": "(주)케이알팜",
-        "MNFCTR_NAME": "Zhejiang Better Pharmaceuticals Co., Ltd",
-        "MNFCTR_PLACE": "Sanjiang Road, Paojiang Industrial Zone, Yuecheng District, Shaoxing, Zhejiang, 312071, P.R. China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2158630871",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수21-42-ND",
-        "INGR_KOR_NAME": "테리파라타이드",
-        "ENTP_NAME": "이성인터내쇼날(주)",
-        "MNFCTR_NAME": "Alembic Pharmaceuticals Limited (API Unit-III)",
-        "MNFCTR_PLACE": "API Division Karakhadi, Plot No. 842-843 Tal-Padra, At.-Karakhadi-391 450, Dist.-Vadodara, Gujarat State, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148880203",
         "NOTICE_CODE": "신물질"
       }
     ]
@@ -36167,7 +36167,7 @@
       "INGR_KOR_NAME": "프란루카스트",
       "ENTP_NAME": "(주)파마코스텍",
       "MNFCTR_NAME": "(주)파마코스텍",
-      "MNFCTR_PLACE": "경기도 화성시",
+      "MNFCTR_PLACE": "경기도 화성시 만세구",
       "MANUF_COUNTRY_CODE_NM": "대한민국",
       "DMF_PERMIT_DATE": "2018-06-11",
       "BIZRNO": "1248550991",
@@ -99899,12 +99899,12 @@
     {
       "DMF_PERMIT_NO": "수163-52-ND",
       "INGR_KOR_NAME": "멜라토닌(미분화)",
-      "ENTP_NAME": "(주)마성엘에스",
+      "ENTP_NAME": "알리코제약(주)",
       "MNFCTR_NAME": "Flamma S.P.A.,Microchem S.r.l.",
       "MNFCTR_PLACE": "Via Bedeschi, 22, 24040 Chignolo d'Isola (Bergamo), Italy,Via Turati, 2 – 29017 Fiorenzuola d'Arda (PC), Italy",
       "MANUF_COUNTRY_CODE_NM": "이탈리아,이탈리아",
       "DMF_PERMIT_DATE": "2026-09-08",
-      "BIZRNO": "2148108333",
+      "BIZRNO": "1348115033",
       "NOTICE_CODE": "신물질"
     },
     {
@@ -102259,6 +102259,28 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-03",
       "BIZRNO": "8318600766",
+      "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "20261204-0--12411-14",
+      "INGR_KOR_NAME": "쿠에티아핀푸마르산염",
+      "ENTP_NAME": "(주)휴시드",
+      "MNFCTR_NAME": "Zenji Pharmaceuticals (Rizhao) Ltd.",
+      "MNFCTR_PLACE": "No.99, Kaohsiung Road, Rizhao, Shandong, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-04",
+      "BIZRNO": "2158676130",
+      "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "20261204-0--12412-13",
+      "INGR_KOR_NAME": "사르포그렐레이트염산염",
+      "ENTP_NAME": "(주)파마피아",
+      "MNFCTR_NAME": "Minsheng Group Shaoxing Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No.315 Tanggong Road, Paojiang Industrial Zone, Shaoxing City, Zhejiang Province",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-04",
+      "BIZRNO": "2158631491",
       "NOTICE_CODE": "별표1"
     }
   ]
