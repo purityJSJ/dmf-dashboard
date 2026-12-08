@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:17:00.450Z",
+  "generatedAt": "2026-12-08T09:03:45.960Z",
   "totalCount": 9270,
   "fetchedCount": 9270,
   "summary": {
@@ -50,15 +50,15 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3774
+        "count": 3775
       },
       {
         "name": "중국",
-        "count": 2950
+        "count": 2949
       },
       {
         "name": "대한민국",
-        "count": 1312
+        "count": 1313
       },
       {
         "name": "이탈리아",
@@ -66,7 +66,7 @@
       },
       {
         "name": "스페인",
-        "count": 251
+        "count": 250
       },
       {
         "name": "독일",
@@ -90,6 +90,28 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "20261207---12414-1",
+        "INGR_KOR_NAME": "피타바스타틴스트론튬수화물",
+        "ENTP_NAME": "엠에프씨주식회사",
+        "MNFCTR_NAME": "엠에프씨주식회사",
+        "MNFCTR_PLACE": "경기도 화성시 만세구",
+        "MANUF_COUNTRY_CODE_NM": "대한민국",
+        "DMF_PERMIT_DATE": "2026-12-07",
+        "BIZRNO": "1348646389",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "세노바메이트",
+        "ENTP_NAME": "이성인터내쇼날(주)",
+        "MNFCTR_NAME": "Optimus Drugs Private Limited Unit-I",
+        "MNFCTR_PLACE": "Sy. No. 239 & 240, Dothigudem Village, B.Pochampally Mandal, Yadadri Bhuvanagiri District, Pincode 508284, Telangana State, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-07",
+        "BIZRNO": "2148880203",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "20261204-0--12412-13",
         "INGR_KOR_NAME": "사르포그렐레이트염산염",
@@ -287,28 +309,6 @@
         "DMF_PERMIT_DATE": "2026-11-26",
         "BIZRNO": "1208128636",
         "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-157-I-777-07",
-        "INGR_KOR_NAME": "에피루비신염산염",
-        "ENTP_NAME": "주식회사지맥스파마켐",
-        "MNFCTR_NAME": "Gemini PharmChem Mannheim GmbH",
-        "MNFCTR_PLACE": "Sandhofer Strasse 96, 68305 Mannheim, Germany",
-        "MANUF_COUNTRY_CODE_NM": "독일",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "3358100453",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수434-95-ND",
-        "INGR_KOR_NAME": "엠파글리플로진",
-        "ENTP_NAME": "에이징생명과학(주)",
-        "MNFCTR_NAME": "Aarti Pharmalabs limited Unit-IV",
-        "MNFCTR_PLACE": "Plot No: E–50, 50/1 & 59/1, M.I.D.C., Tarapur, Taluka & District: Palghar, 401 506, Maharashtra, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "2148890579",
-        "NOTICE_CODE": "신물질"
       }
     ]
   },
@@ -27135,7 +27135,7 @@
       "DMF_PERMIT_NO": "20080829-85-D-73-11(6)",
       "INGR_KOR_NAME": "시프로플록사신염산염수화물",
       "ENTP_NAME": "주식회사가피바이오",
-      "MNFCTR_NAME": "Shangyu Jingxin Pharmaceutical Co., Ltd",
+      "MNFCTR_NAME": "Shaoxing Jingxin Pharmaceutical Co., Ltd.",
       "MNFCTR_PLACE": "No.31 Weisan Road,  Hangzhou Bay Shangyu Economic and Technological Development Area, Zhejiang Province",
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2015-09-09",
@@ -46611,17 +46611,6 @@
       "DMF_PERMIT_DATE": "2020-05-04",
       "BIZRNO": "1248136268",
       "NOTICE_CODE": "별표1"
-    },
-    {
-      "DMF_PERMIT_NO": "수1673-33-ND",
-      "INGR_KOR_NAME": "라사길린타르타르산염",
-      "ENTP_NAME": "(주)경보제약",
-      "MNFCTR_NAME": "Interquim, S.A.",
-      "MNFCTR_PLACE": "c/ Joan Buscalla, 10, 08173 Sant Cugat del Vallaes(Barcelona), Spain",
-      "MANUF_COUNTRY_CODE_NM": "스페인",
-      "DMF_PERMIT_DATE": "2020-05-04",
-      "BIZRNO": "3128104567",
-      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "20200504-210-J-496",
@@ -75488,17 +75477,6 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": "수582-7-ND(2)",
-      "INGR_KOR_NAME": "페라미비르수화물",
-      "ENTP_NAME": "(주)경보제약",
-      "MNFCTR_NAME": "Zenji Pharmaceuticals (Suzhou) Ltd.",
-      "MNFCTR_PLACE": "No.122, Xuqing Road, Xuguan, Suzhou City, Jiangsu Province, P.R. China",
-      "MANUF_COUNTRY_CODE_NM": "중국",
-      "DMF_PERMIT_DATE": "2024-04-05",
-      "BIZRNO": "3128104567",
-      "NOTICE_CODE": "신물질"
-    },
-    {
       "DMF_PERMIT_NO": "20240405-138-H-422-19",
       "INGR_KOR_NAME": "에르도스테인",
       "ENTP_NAME": "(주)나르샤팜",
@@ -102282,6 +102260,28 @@
       "DMF_PERMIT_DATE": "2026-12-04",
       "BIZRNO": "2158631491",
       "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "세노바메이트",
+      "ENTP_NAME": "이성인터내쇼날(주)",
+      "MNFCTR_NAME": "Optimus Drugs Private Limited Unit-I",
+      "MNFCTR_PLACE": "Sy. No. 239 & 240, Dothigudem Village, B.Pochampally Mandal, Yadadri Bhuvanagiri District, Pincode 508284, Telangana State, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-07",
+      "BIZRNO": "2148880203",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261207---12414-1",
+      "INGR_KOR_NAME": "피타바스타틴스트론튬수화물",
+      "ENTP_NAME": "엠에프씨주식회사",
+      "MNFCTR_NAME": "엠에프씨주식회사",
+      "MNFCTR_PLACE": "경기도 화성시 만세구",
+      "MANUF_COUNTRY_CODE_NM": "대한민국",
+      "DMF_PERMIT_DATE": "2026-12-07",
+      "BIZRNO": "1348646389",
+      "NOTICE_CODE": ""
     }
   ]
 }
