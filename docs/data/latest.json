@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:03:45.960Z",
-  "totalCount": 9270,
-  "fetchedCount": 9270,
+  "generatedAt": "2026-12-09T08:38:10.577Z",
+  "totalCount": 9273,
+  "fetchedCount": 9273,
   "summary": {
-    "uniqueCompanies": 445,
+    "uniqueCompanies": 446,
     "uniqueCountries": 49,
     "topCompanies": [
       {
@@ -50,11 +50,11 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3775
+        "count": 3776
       },
       {
         "name": "중국",
-        "count": 2949
+        "count": 2950
       },
       {
         "name": "대한민국",
@@ -91,7 +91,40 @@
     ],
     "recent": [
       {
-        "DMF_PERMIT_NO": "20261207---12414-1",
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "염화나트륨",
+        "ENTP_NAME": "삼전순약공업(주)",
+        "MNFCTR_NAME": "Dominion Salt Limited",
+        "MNFCTR_PLACE": "89 Totara Street, Mount Maunganui, Tauranga 3116, New Zealand",
+        "MANUF_COUNTRY_CODE_NM": "뉴질랜드",
+        "DMF_PERMIT_DATE": "2026-12-08",
+        "BIZRNO": "1258115515",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "아세틸시스테인",
+        "ENTP_NAME": "팜켐서비스 주식회사",
+        "MNFCTR_NAME": "Sarshika Pharmachem LLP",
+        "MNFCTR_PLACE": "Plot no. 694(Sub layout), Vasanthanarasapura 2nd Phase, Industrial Area, Kora Hobli, Tumkur(Taluk) – 572128, Tumkur, Tumakuru, Karnataka India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-08",
+        "BIZRNO": "5878702262",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "레바미피드",
+        "ENTP_NAME": "주식회사하이팜",
+        "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co., Ltd",
+        "MNFCTR_PLACE": "No. 699, Changle Avenue, Jiangxi Fengxin Industrial Park, Fengxin County, 330700, Yichun City, Jiangxi Province, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-08",
+        "BIZRNO": "4388103370",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "346-10-ND",
         "INGR_KOR_NAME": "피타바스타틴스트론튬수화물",
         "ENTP_NAME": "엠에프씨주식회사",
         "MNFCTR_NAME": "엠에프씨주식회사",
@@ -99,10 +132,10 @@
         "MANUF_COUNTRY_CODE_NM": "대한민국",
         "DMF_PERMIT_DATE": "2026-12-07",
         "BIZRNO": "1348646389",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "수21-43-ND",
         "INGR_KOR_NAME": "세노바메이트",
         "ENTP_NAME": "이성인터내쇼날(주)",
         "MNFCTR_NAME": "Optimus Drugs Private Limited Unit-I",
@@ -110,10 +143,10 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-07",
         "BIZRNO": "2148880203",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
-        "DMF_PERMIT_NO": "20261204-0--12412-13",
+        "DMF_PERMIT_NO": "20261204-209-J-2336",
         "INGR_KOR_NAME": "사르포그렐레이트염산염",
         "ENTP_NAME": "(주)파마피아",
         "MNFCTR_NAME": "Minsheng Group Shaoxing Pharmaceutical Co., Ltd.",
@@ -124,7 +157,7 @@
         "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": "20261204-0--12411-14",
+        "DMF_PERMIT_NO": "20261204-172-I-776-29",
         "INGR_KOR_NAME": "쿠에티아핀푸마르산염",
         "ENTP_NAME": "(주)휴시드",
         "MNFCTR_NAME": "Zenji Pharmaceuticals (Rizhao) Ltd.",
@@ -276,39 +309,6 @@
         "DMF_PERMIT_DATE": "2026-11-27",
         "BIZRNO": "2918102812",
         "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "수522-8-ND(2)",
-        "INGR_KOR_NAME": "에제티미브",
-        "ENTP_NAME": "(주)팜피아",
-        "MNFCTR_NAME": "Nantong Chanyoo Pharmatech Co., Ltd.",
-        "MNFCTR_PLACE": "No.2 Tonghai Si Road, Yangkou Chemical Industrial Park, Rudong Coastal Economic Development Zone, Nantong, Jiangsu Province 226407, P.R. China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-27",
-        "BIZRNO": "8138100574",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "수386-4-ND(1)",
-        "INGR_KOR_NAME": "에제티미브",
-        "ENTP_NAME": "주식회사에이치에스디바이오",
-        "MNFCTR_NAME": "Shandong Boyuan Pharmaceutical Co., Ltd.",
-        "MNFCTR_PLACE": "No. 169, Huiyu South Road, Yucheng High-tech Development Zone, Dezhou City, Shandong Province, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "6698603775",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20261126-211-J-2329",
-        "INGR_KOR_NAME": "라타노프로스트",
-        "ENTP_NAME": "(주)삼오제약",
-        "MNFCTR_NAME": "INKE OPHTHALMICS, S.L.",
-        "MNFCTR_PLACE": "Carrer de Tramontana, 3, 08793 Avinyonet del Penedés, Barcelona, SPAIN",
-        "MANUF_COUNTRY_CODE_NM": "스페인",
-        "DMF_PERMIT_DATE": "2026-11-26",
-        "BIZRNO": "1208128636",
-        "NOTICE_CODE": "별표1"
       }
     ]
   },
@@ -45549,8 +45549,8 @@
       "DMF_PERMIT_NO": "20200305-209-J-420",
       "INGR_KOR_NAME": "라미부딘",
       "ENTP_NAME": "(주)글락소스미스클라인",
-      "MNFCTR_NAME": "Tianish Laboratories Private Limited(Unit 2)",
-      "MNFCTR_PLACE": "Survey No. 10 & 42, Gaddapotharam(V) Kazipally Industrial Area Jinnaram Mandal Sangareddy District – 502319 Telangana State, India",
+      "MNFCTR_NAME": "Matrix Pharmacorp Private Limited Unit 2",
+      "MNFCTR_PLACE": "Survey No.10 and 42, Kazipally Industrial Area, Gaddapotharam Sangareddy District – 502 319, Telangana, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2020-03-05",
       "BIZRNO": "1068156683",
@@ -69716,8 +69716,8 @@
       "DMF_PERMIT_NO": "20050831-67-B-174-01(3)",
       "INGR_KOR_NAME": "파모티딘",
       "ENTP_NAME": "제일약품(주)",
-      "MNFCTR_NAME": "IPCA Laboratories Limited.",
-      "MNFCTR_PLACE": "PLOT NO. 4722, 4723, 4731 & 4732, GIDC Estate, City: ANKLESHWAR, Dist. BHARUCH GUJARAT STATE, INDIA",
+      "MNFCTR_NAME": "SULESHVARI PHARMA PVT. LTD.",
+      "MNFCTR_PLACE": "Plot No. 4722, 4723, 4731 & 4732, GIDC Estate, Ankleshwar, District-Bharuch, Gujarat, 393 002, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2023-02-20",
       "BIZRNO": "6288800669",
@@ -102240,7 +102240,7 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": "20261204-0--12411-14",
+      "DMF_PERMIT_NO": "20261204-172-I-776-29",
       "INGR_KOR_NAME": "쿠에티아핀푸마르산염",
       "ENTP_NAME": "(주)휴시드",
       "MNFCTR_NAME": "Zenji Pharmaceuticals (Rizhao) Ltd.",
@@ -102251,7 +102251,7 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": "20261204-0--12412-13",
+      "DMF_PERMIT_NO": "20261204-209-J-2336",
       "INGR_KOR_NAME": "사르포그렐레이트염산염",
       "ENTP_NAME": "(주)파마피아",
       "MNFCTR_NAME": "Minsheng Group Shaoxing Pharmaceutical Co., Ltd.",
@@ -102262,7 +102262,7 @@
       "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "수21-43-ND",
       "INGR_KOR_NAME": "세노바메이트",
       "ENTP_NAME": "이성인터내쇼날(주)",
       "MNFCTR_NAME": "Optimus Drugs Private Limited Unit-I",
@@ -102270,10 +102270,10 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-07",
       "BIZRNO": "2148880203",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": "20261207---12414-1",
+      "DMF_PERMIT_NO": "346-10-ND",
       "INGR_KOR_NAME": "피타바스타틴스트론튬수화물",
       "ENTP_NAME": "엠에프씨주식회사",
       "MNFCTR_NAME": "엠에프씨주식회사",
@@ -102281,6 +102281,39 @@
       "MANUF_COUNTRY_CODE_NM": "대한민국",
       "DMF_PERMIT_DATE": "2026-12-07",
       "BIZRNO": "1348646389",
+      "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "레바미피드",
+      "ENTP_NAME": "주식회사하이팜",
+      "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co., Ltd",
+      "MNFCTR_PLACE": "No. 699, Changle Avenue, Jiangxi Fengxin Industrial Park, Fengxin County, 330700, Yichun City, Jiangxi Province, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-08",
+      "BIZRNO": "4388103370",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "아세틸시스테인",
+      "ENTP_NAME": "팜켐서비스 주식회사",
+      "MNFCTR_NAME": "Sarshika Pharmachem LLP",
+      "MNFCTR_PLACE": "Plot no. 694(Sub layout), Vasanthanarasapura 2nd Phase, Industrial Area, Kora Hobli, Tumkur(Taluk) – 572128, Tumkur, Tumakuru, Karnataka India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-08",
+      "BIZRNO": "5878702262",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "염화나트륨",
+      "ENTP_NAME": "삼전순약공업(주)",
+      "MNFCTR_NAME": "Dominion Salt Limited",
+      "MNFCTR_PLACE": "89 Totara Street, Mount Maunganui, Tauranga 3116, New Zealand",
+      "MANUF_COUNTRY_CODE_NM": "뉴질랜드",
+      "DMF_PERMIT_DATE": "2026-12-08",
+      "BIZRNO": "1258115515",
       "NOTICE_CODE": ""
     }
   ]
