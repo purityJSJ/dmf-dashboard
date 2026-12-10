@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T08:38:10.577Z",
-  "totalCount": 9273,
-  "fetchedCount": 9273,
+  "generatedAt": "2026-12-10T12:06:49.566Z",
+  "totalCount": 9275,
+  "fetchedCount": 9275,
   "summary": {
     "uniqueCompanies": 446,
     "uniqueCountries": 49,
@@ -43,8 +43,8 @@
         "count": 159
       },
       {
-        "name": "(주)성진엑심",
-        "count": 155
+        "name": "㈜하이플",
+        "count": 156
       }
     ],
     "topCountries": [
@@ -54,7 +54,7 @@
       },
       {
         "name": "중국",
-        "count": 2950
+        "count": 2951
       },
       {
         "name": "대한민국",
@@ -66,7 +66,7 @@
       },
       {
         "name": "스페인",
-        "count": 250
+        "count": 251
       },
       {
         "name": "독일",
@@ -92,6 +92,39 @@
     "recent": [
       {
         "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "락툴로오스 농축액",
+        "ENTP_NAME": "(주)나르샤팜",
+        "MNFCTR_NAME": "SYNGARS TECHNOLOGY CO., LTD.",
+        "MNFCTR_PLACE": "No. 80, Songshan Road, Baishe, Lanxi, Jinhua, Zhejiang, 321116, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-09",
+        "BIZRNO": "6278100293",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
+        "INGR_KOR_NAME": "미녹시딜",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Malladi Drugs & Pharmaceuticals Limited ",
+        "MNFCTR_PLACE": "Unit-5, Plot No: 49, 50, 55 & 56, IDA, Gajulamandyam, Attur (P.O), Rnigunta-517 520, Tirupati District, Andhra Pradesh, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-09",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수556-4-ND",
+        "INGR_KOR_NAME": "미페프리스톤(미분화)",
+        "ENTP_NAME": "현대약품(주)",
+        "MNFCTR_NAME": "Curia Spain S.A.U",
+        "MNFCTR_PLACE": "Parcela 105, Lugar Parque Tecnologico, Boecillo, Valladolid, 47151, Spain",
+        "MANUF_COUNTRY_CODE_NM": "스페인",
+        "DMF_PERMIT_DATE": "2026-12-09",
+        "BIZRNO": "1308100988",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261208-211-J-2334",
         "INGR_KOR_NAME": "염화나트륨",
         "ENTP_NAME": "삼전순약공업(주)",
         "MNFCTR_NAME": "Dominion Salt Limited",
@@ -99,10 +132,10 @@
         "MANUF_COUNTRY_CODE_NM": "뉴질랜드",
         "DMF_PERMIT_DATE": "2026-12-08",
         "BIZRNO": "1258115515",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20261208-139-H-475-09",
         "INGR_KOR_NAME": "아세틸시스테인",
         "ENTP_NAME": "팜켐서비스 주식회사",
         "MNFCTR_NAME": "Sarshika Pharmachem LLP",
@@ -110,10 +143,10 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-08",
         "BIZRNO": "5878702262",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20070504-4-B-240-14(54)",
         "INGR_KOR_NAME": "레바미피드",
         "ENTP_NAME": "주식회사하이팜",
         "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co., Ltd",
@@ -121,7 +154,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-08",
         "BIZRNO": "4388103370",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "346-10-ND",
@@ -275,39 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-01",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20261201-131-H-478-15",
-        "INGR_KOR_NAME": "S-암로디핀베실산염2.5수화물",
-        "ENTP_NAME": "에이스바이오팜주식회사",
-        "MNFCTR_NAME": "PRUDENCE LIFECARE PVT. LTD.",
-        "MNFCTR_PLACE": "PLOT NO. - 6104/6, G.I.D.C. INDUSTRIAL ESTATE, ANKLESHWAR, DIST.-BHARUCH - 393 002, GUJARAT, INDIA",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-01",
-        "BIZRNO": "2148762038",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수81-26-ND",
-        "INGR_KOR_NAME": "아이코트로킨라",
-        "ENTP_NAME": "(주)한국얀센",
-        "MNFCTR_NAME": "Janssen Pharmaceutica NV ",
-        "MNFCTR_PLACE": "Janssen Pharmaceuticalaan 3, B-2440 Geel, Belgium",
-        "MANUF_COUNTRY_CODE_NM": "벨기에",
-        "DMF_PERMIT_DATE": "2026-11-30",
-        "BIZRNO": "1208111440",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "수812-38-ND(1)",
-        "INGR_KOR_NAME": "피네레논(미분화)",
-        "ENTP_NAME": "(주)메디포엠",
-        "MNFCTR_NAME": "Alivus Life Sciences Limited",
-        "MNFCTR_PLACE": "Plot No. 3109, GIDC Industrial Estate, Ankleshwar - 393 002, Dist. Bharuch, Gujarat State, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-11-27",
-        "BIZRNO": "2918102812",
         "NOTICE_CODE": "신물질"
       }
     ]
@@ -15737,7 +15737,7 @@
     },
     {
       "DMF_PERMIT_NO": "20121108-132-H-226-19",
-      "INGR_KOR_NAME": "아토르바스타틴칼슘",
+      "INGR_KOR_NAME": "아토르바스타틴칼슘삼수화물",
       "ENTP_NAME": "명문바이오(주)",
       "MNFCTR_NAME": "명문바이오(주)",
       "MNFCTR_PLACE": "경기도 화성시",
@@ -24118,7 +24118,7 @@
       "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": "수5-1-ND(1)",
+      "DMF_PERMIT_NO": "수5-1-ND(A)",
       "INGR_KOR_NAME": "레미펜타닐염산염",
       "ENTP_NAME": "백수의약(주)",
       "MNFCTR_NAME": "Macfarlan Smith Ltd.",
@@ -29511,8 +29511,8 @@
       "DMF_PERMIT_NO": "20160713-170-I-472-16",
       "INGR_KOR_NAME": "토피라메이트",
       "ENTP_NAME": "에이스바이오팜주식회사",
-      "MNFCTR_NAME": "Nifty Labs Pvt., Ltd.",
-      "MNFCTR_PLACE": "Plot No. 50-A, B, G & H, 64-A, B, C & D, 65-A, B, C & D, 66-A & B, 67-A & B, I.D.A., Kondapally, Ibrahimpatnam(M), NTR Dist, Andhra Pradesh - 521 228, India",
+      "MNFCTR_NAME": "Nifty Labs Private Limited",
+      "MNFCTR_PLACE": "Plot No. 50-A,B,G&H, 64-A,B,C&D, 65-A,B,C&D, 66-A&B, 67-A&B, IDA Kondapally, Ibrahimpatnam, Mandal, NTR District-521228, Andhra Pradesh, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2016-07-13",
       "BIZRNO": "2148762038",
@@ -81222,7 +81222,7 @@
       "DMF_PERMIT_NO": "20250205-211-J-1754",
       "INGR_KOR_NAME": "미녹시딜",
       "ENTP_NAME": "(주)마성엘에스",
-      "MNFCTR_NAME": "Sonia Organics",
+      "MNFCTR_NAME": "Mavion Pharmasciences Private Limited",
       "MNFCTR_PLACE": "11/2, Attibelle Industrial Area Balagaranahalli Village, Anekal Taulk Bengaluru-562 107, India",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2025-02-05",
@@ -89500,17 +89500,6 @@
       "DMF_PERMIT_DATE": "2025-09-05",
       "BIZRNO": "2148189068",
       "NOTICE_CODE": "신물질"
-    },
-    {
-      "DMF_PERMIT_NO": "20240614-210-J-1717(B)",
-      "INGR_KOR_NAME": "리라글루티드",
-      "ENTP_NAME": "(주)한독",
-      "MNFCTR_NAME": "Biocon Limited (Site-2)",
-      "MNFCTR_PLACE": "Special Economic Zone, Plot No. 2, 3, 4 & 5, Phase IV, Bommasandra-Jigani Link Road, Bommasandra Post, Bengaluru, Karnataka 560099, India",
-      "MANUF_COUNTRY_CODE_NM": "인도",
-      "DMF_PERMIT_DATE": "2025-09-05",
-      "BIZRNO": "2208100530",
-      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "수972-3-ND",
@@ -102284,7 +102273,7 @@
       "NOTICE_CODE": "신물질"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20070504-4-B-240-14(54)",
       "INGR_KOR_NAME": "레바미피드",
       "ENTP_NAME": "주식회사하이팜",
       "MNFCTR_NAME": "Jiangxi Synergy Pharmaceutical Co., Ltd",
@@ -102292,10 +102281,10 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-08",
       "BIZRNO": "4388103370",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20261208-139-H-475-09",
       "INGR_KOR_NAME": "아세틸시스테인",
       "ENTP_NAME": "팜켐서비스 주식회사",
       "MNFCTR_NAME": "Sarshika Pharmachem LLP",
@@ -102303,10 +102292,10 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-08",
       "BIZRNO": "5878702262",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20261208-211-J-2334",
       "INGR_KOR_NAME": "염화나트륨",
       "ENTP_NAME": "삼전순약공업(주)",
       "MNFCTR_NAME": "Dominion Salt Limited",
@@ -102314,6 +102303,39 @@
       "MANUF_COUNTRY_CODE_NM": "뉴질랜드",
       "DMF_PERMIT_DATE": "2026-12-08",
       "BIZRNO": "1258115515",
+      "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "수556-4-ND",
+      "INGR_KOR_NAME": "미페프리스톤(미분화)",
+      "ENTP_NAME": "현대약품(주)",
+      "MNFCTR_NAME": "Curia Spain S.A.U",
+      "MNFCTR_PLACE": "Parcela 105, Lugar Parque Tecnologico, Boecillo, Valladolid, 47151, Spain",
+      "MANUF_COUNTRY_CODE_NM": "스페인",
+      "DMF_PERMIT_DATE": "2026-12-09",
+      "BIZRNO": "1308100988",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
+      "INGR_KOR_NAME": "미녹시딜",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Malladi Drugs & Pharmaceuticals Limited ",
+      "MNFCTR_PLACE": "Unit-5, Plot No: 49, 50, 55 & 56, IDA, Gajulamandyam, Attur (P.O), Rnigunta-517 520, Tirupati District, Andhra Pradesh, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-09",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "락툴로오스 농축액",
+      "ENTP_NAME": "(주)나르샤팜",
+      "MNFCTR_NAME": "SYNGARS TECHNOLOGY CO., LTD.",
+      "MNFCTR_PLACE": "No. 80, Songshan Road, Baishe, Lanxi, Jinhua, Zhejiang, 321116, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-09",
+      "BIZRNO": "6278100293",
       "NOTICE_CODE": ""
     }
   ]
