@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T12:06:49.566Z",
-  "totalCount": 9275,
-  "fetchedCount": 9275,
+  "generatedAt": "2026-12-11T12:52:42.134Z",
+  "totalCount": 9272,
+  "fetchedCount": 9272,
   "summary": {
     "uniqueCompanies": 446,
     "uniqueCountries": 49,
@@ -16,7 +16,7 @@
       },
       {
         "name": "에이징생명과학(주)",
-        "count": 286
+        "count": 285
       },
       {
         "name": "(주)국전",
@@ -54,11 +54,11 @@
       },
       {
         "name": "중국",
-        "count": 2951
+        "count": 2950
       },
       {
         "name": "대한민국",
-        "count": 1313
+        "count": 1312
       },
       {
         "name": "이탈리아",
@@ -91,7 +91,7 @@
     ],
     "recent": [
       {
-        "DMF_PERMIT_NO": null,
+        "DMF_PERMIT_NO": "20261209-211-J-2335",
         "INGR_KOR_NAME": "락툴로오스 농축액",
         "ENTP_NAME": "(주)나르샤팜",
         "MNFCTR_NAME": "SYNGARS TECHNOLOGY CO., LTD.",
@@ -99,7 +99,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-09",
         "BIZRNO": "6278100293",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
@@ -110,7 +110,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-09",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "수556-4-ND",
@@ -121,7 +121,7 @@
         "MANUF_COUNTRY_CODE_NM": "스페인",
         "DMF_PERMIT_DATE": "2026-12-09",
         "BIZRNO": "1308100988",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "20261208-211-J-2334",
@@ -15931,17 +15931,6 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2012-11-22",
       "BIZRNO": "1188100601",
-      "NOTICE_CODE": "별표1"
-    },
-    {
-      "DMF_PERMIT_NO": "20120803-161-I-28-02(6)",
-      "INGR_KOR_NAME": "트라마돌염산염",
-      "ENTP_NAME": "아이엠씨디코리아주식회사",
-      "MNFCTR_NAME": "Wavelength Enterprises Ltd.",
-      "MNFCTR_PLACE": "Neot Hovav Eco-Industrial Park, POB 3593, Be'er Sheva 8413502, Israel",
-      "MANUF_COUNTRY_CODE_NM": "이스라엘",
-      "DMF_PERMIT_DATE": "2012-11-22",
-      "BIZRNO": "2138634148",
       "NOTICE_CODE": "별표1"
     },
     {
@@ -35181,17 +35170,6 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2018-03-26",
       "BIZRNO": "1188100601",
-      "NOTICE_CODE": "별표1"
-    },
-    {
-      "DMF_PERMIT_NO": "20180208-209-J-153(1)",
-      "INGR_KOR_NAME": "팜시클로버",
-      "ENTP_NAME": "에이징생명과학(주)",
-      "MNFCTR_NAME": "Shanghai Pharma Group Changzhou Kony Parmaceutical Co., Ltd.",
-      "MNFCTR_PLACE": "No. 35-1, Yixi Road, Daixi, Luoyang Town, Wujin District Changzhou, Jiangsu 213105, China",
-      "MANUF_COUNTRY_CODE_NM": "중국",
-      "DMF_PERMIT_DATE": "2018-03-26",
-      "BIZRNO": "2148890579",
       "NOTICE_CODE": "별표1"
     },
     {
@@ -65981,17 +65959,6 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2022-07-08",
       "BIZRNO": "2298110729",
-      "NOTICE_CODE": "별표1"
-    },
-    {
-      "DMF_PERMIT_NO": "20220708-209-J-1328",
-      "INGR_KOR_NAME": "목시플록사신염산염",
-      "ENTP_NAME": "한미정밀화학(주)",
-      "MNFCTR_NAME": "한미정밀화학(주)",
-      "MNFCTR_PLACE": "경기도 시흥시",
-      "MANUF_COUNTRY_CODE_NM": "대한민국",
-      "DMF_PERMIT_DATE": "2022-07-08",
-      "BIZRNO": "1338122206",
       "NOTICE_CODE": "별표1"
     },
     {
@@ -102314,7 +102281,7 @@
       "MANUF_COUNTRY_CODE_NM": "스페인",
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "1308100988",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
@@ -102325,10 +102292,10 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
-      "DMF_PERMIT_NO": null,
+      "DMF_PERMIT_NO": "20261209-211-J-2335",
       "INGR_KOR_NAME": "락툴로오스 농축액",
       "ENTP_NAME": "(주)나르샤팜",
       "MNFCTR_NAME": "SYNGARS TECHNOLOGY CO., LTD.",
@@ -102336,7 +102303,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "6278100293",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     }
   ]
 }
