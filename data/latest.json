@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T12:52:42.134Z",
-  "totalCount": 9272,
-  "fetchedCount": 9272,
+  "generatedAt": "2026-12-12T13:01:05.217Z",
+  "totalCount": 9277,
+  "fetchedCount": 9277,
   "summary": {
     "uniqueCompanies": 446,
     "uniqueCountries": 49,
@@ -44,21 +44,21 @@
       },
       {
         "name": "㈜하이플",
-        "count": 156
+        "count": 158
       }
     ],
     "topCountries": [
       {
         "name": "인도",
-        "count": 3776
+        "count": 3777
       },
       {
         "name": "중국",
-        "count": 2950
+        "count": 2956
       },
       {
         "name": "대한민국",
-        "count": 1312
+        "count": 1313
       },
       {
         "name": "이탈리아",
@@ -74,7 +74,7 @@
       },
       {
         "name": "일본",
-        "count": 182
+        "count": 181
       },
       {
         "name": "스위스",
@@ -90,6 +90,72 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "20250116-210-J-1742(2)",
+        "INGR_KOR_NAME": "린코마이신염산염수화물",
+        "ENTP_NAME": "동광제약(주)",
+        "MNFCTR_NAME": "Topfond Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 66 Jianshe Road, High-Tech Industrial Development District, Zhumadian City, Henan Province, 463000, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "2018644250",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261211-84-D-175-15",
+        "INGR_KOR_NAME": "세페핌염산염수화물",
+        "ENTP_NAME": "(주)삼풍파인켐",
+        "MNFCTR_NAME": "NCPC Hebei Huamin Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 98 Hainan Road, Economic and Technological Development zone, Shijiazhuang, Hebei Province China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "6148600803",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261211-209-J-2354",
+        "INGR_KOR_NAME": "히드로코르티손숙시네이트나트륨",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Henan Lihua Pharmaceutical Co., Ltd.,Henan Lihua Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No.1, Northwest corner of Jingzhong Road and Xinglong Road, Tangyin Hi-Tech Zone, Anyang, Henan, China,Middle of Huanghe Street, Anyang Hi-Tech Industry Development Zone 455000, China",
+        "MANUF_COUNTRY_CODE_NM": "중국,중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "6160-14-ND",
+        "INGR_KOR_NAME": "바레니클린옥살산염수화물",
+        "ENTP_NAME": "(주)애거슨바이오",
+        "MNFCTR_NAME": "(주)애거슨바이오,Viwit Pharmaceutical Co.,Ltd.",
+        "MNFCTR_PLACE": "충청북도 음성군",
+        "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "3888601408",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
+        "INGR_KOR_NAME": "리보플라빈",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Hubei Guangji Pharmaceutical Co., Ltd",
+        "MNFCTR_PLACE": "B area of Dajin Guangji pharmaceutical Bio-Industry Park, Wuxue City, Hubei Province",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수434-16-ND(A)",
+        "INGR_KOR_NAME": "에피나코나졸",
+        "ENTP_NAME": "(주)메디포엠",
+        "MNFCTR_NAME": "Virupaksha Organics Limited Unit-I",
+        "MNFCTR_PLACE": "Survey No. 10, Gaddapotharam Village, Jinnaram Mandal, Sangareddy District-502319, Telangana, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "2918102812",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "20261209-211-J-2335",
         "INGR_KOR_NAME": "락툴로오스 농축액",
@@ -242,72 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "8748801320",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20050831-62-A-119-02(14)",
-        "INGR_KOR_NAME": "클래리트로마이신",
-        "ENTP_NAME": "대신무약(주)",
-        "MNFCTR_NAME": "Synthimed Labs Private Limited",
-        "MNFCTR_PLACE": "Village Bhagwanpur, Barwala Road, Derabassi-140507, District S.A.S Nagar (Mohali), Punjab, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-02",
-        "BIZRNO": "2148189068",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20210427-211-J-802(4)",
-        "INGR_KOR_NAME": "아스코르브산",
-        "ENTP_NAME": "주식회사펠릭스",
-        "MNFCTR_NAME": "CSPC WEISHENG PHARMACEUTICAL(SHIJIAZHUANG) CO., LTD.",
-        "MNFCTR_PLACE": "No. 898 Zhongshan East Road, High-Tech Industrial Development Zone, Shijiazhuang, Hebei Province, China. Post Code: 050035",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-02",
-        "BIZRNO": "2158744917",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20200831-67-B-431-13(A)",
-        "INGR_KOR_NAME": "파모티딘",
-        "ENTP_NAME": "(주)에스지바이오켐",
-        "MNFCTR_NAME": "Kekule Pharma Limited",
-        "MNFCTR_PLACE": "Sy. No. 180/1 to 15, MIA, Khazipally, Khazipally(Village), Jinnaram(Mandal), Sangareddy(Dist.), Telangana State India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-02",
-        "BIZRNO": "1388130720",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "3595-1-ND(B)",
-        "INGR_KOR_NAME": "올메사르탄메독소밀",
-        "ENTP_NAME": "(주)팜피아",
-        "MNFCTR_NAME": "Chieron Active Ingredients Private Limited",
-        "MNFCTR_PLACE": "Sy. No. 69, Chandrapadiya Village, Vinjamur Mandal, SPSR Nellore District-524228, Andhra Pradesh, India",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-02",
-        "BIZRNO": "8138100574",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20261202-209-J-2337",
-        "INGR_KOR_NAME": "니세르골린",
-        "ENTP_NAME": "(주)알에이치바이오팜",
-        "MNFCTR_NAME": "Jiangsu Hi-stone Pharmaceutical Co.,Ltd.",
-        "MNFCTR_PLACE": "Yaozhen Village, Zhitang Town, Changshu City, Jiangsu Province, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-02",
-        "BIZRNO": "3218701718",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수30-13-ND",
-        "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
-        "ENTP_NAME": "㈜하이플",
-        "MNFCTR_NAME": "Zhejiang Haoge Pharmaceutical Co., Ltd.",
-        "MNFCTR_PLACE": "No. 518, High & New West 1st Road, Tongxiang Economic Development Zone, Tongxiag City, Jiaxing City, Zhejiang Province, P.R. China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-01",
-        "BIZRNO": "4338600179",
         "NOTICE_CODE": "신물질"
       }
     ]
@@ -4624,17 +4624,6 @@
       "DMF_PERMIT_DATE": "2008-05-07",
       "BIZRNO": "1078198139",
       "NOTICE_CODE": "신물질"
-    },
-    {
-      "DMF_PERMIT_NO": "2487-1-ND",
-      "INGR_KOR_NAME": "블로난세린",
-      "ENTP_NAME": "부광약품(주)",
-      "MNFCTR_NAME": "Sumitomo Pharma Co., Ltd.",
-      "MNFCTR_PLACE": "Suzuka Plant:1450, Yasuzuka-cho,Suzuka-city,Mie, 513-0818",
-      "MANUF_COUNTRY_CODE_NM": "일본",
-      "DMF_PERMIT_DATE": "2008-05-07",
-      "BIZRNO": "1188100450",
-      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "4063-1-ND",
@@ -102304,6 +102293,72 @@
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "6278100293",
       "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "수434-16-ND(A)",
+      "INGR_KOR_NAME": "에피나코나졸",
+      "ENTP_NAME": "(주)메디포엠",
+      "MNFCTR_NAME": "Virupaksha Organics Limited Unit-I",
+      "MNFCTR_PLACE": "Survey No. 10, Gaddapotharam Village, Jinnaram Mandal, Sangareddy District-502319, Telangana, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "2918102812",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
+      "INGR_KOR_NAME": "리보플라빈",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Hubei Guangji Pharmaceutical Co., Ltd",
+      "MNFCTR_PLACE": "B area of Dajin Guangji pharmaceutical Bio-Industry Park, Wuxue City, Hubei Province",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "6160-14-ND",
+      "INGR_KOR_NAME": "바레니클린옥살산염수화물",
+      "ENTP_NAME": "(주)애거슨바이오",
+      "MNFCTR_NAME": "(주)애거슨바이오,Viwit Pharmaceutical Co.,Ltd.",
+      "MNFCTR_PLACE": "충청북도 음성군",
+      "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "3888601408",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261211-209-J-2354",
+      "INGR_KOR_NAME": "히드로코르티손숙시네이트나트륨",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Henan Lihua Pharmaceutical Co., Ltd.,Henan Lihua Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No.1, Northwest corner of Jingzhong Road and Xinglong Road, Tangyin Hi-Tech Zone, Anyang, Henan, China,Middle of Huanghe Street, Anyang Hi-Tech Industry Development Zone 455000, China",
+      "MANUF_COUNTRY_CODE_NM": "중국,중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261211-84-D-175-15",
+      "INGR_KOR_NAME": "세페핌염산염수화물",
+      "ENTP_NAME": "(주)삼풍파인켐",
+      "MNFCTR_NAME": "NCPC Hebei Huamin Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 98 Hainan Road, Economic and Technological Development zone, Shijiazhuang, Hebei Province China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "6148600803",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20250116-210-J-1742(2)",
+      "INGR_KOR_NAME": "린코마이신염산염수화물",
+      "ENTP_NAME": "동광제약(주)",
+      "MNFCTR_NAME": "Topfond Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 66 Jianshe Road, High-Tech Industrial Development District, Zhumadian City, Henan Province, 463000, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "2018644250",
+      "NOTICE_CODE": ""
     }
   ]
 }
