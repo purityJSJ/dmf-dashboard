@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:01:05.217Z",
+  "generatedAt": "2026-12-13T10:52:37.661Z",
   "totalCount": 9277,
   "fetchedCount": 9277,
   "summary": {
@@ -99,7 +99,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "2018644250",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20261211-84-D-175-15",
@@ -110,7 +110,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "6148600803",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20261211-209-J-2354",
@@ -121,7 +121,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국,중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "6160-14-ND",
@@ -132,7 +132,7 @@
         "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "3888601408",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
@@ -143,7 +143,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "수434-16-ND(A)",
@@ -154,7 +154,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "2918102812",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "20261209-211-J-2335",
@@ -102303,7 +102303,7 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "2918102812",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
@@ -102314,7 +102314,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "6160-14-ND",
@@ -102325,7 +102325,7 @@
       "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "3888601408",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "신물질"
     },
     {
       "DMF_PERMIT_NO": "20261211-209-J-2354",
@@ -102336,7 +102336,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국,중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "20261211-84-D-175-15",
@@ -102347,7 +102347,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "6148600803",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "20250116-210-J-1742(2)",
@@ -102358,7 +102358,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "2018644250",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     }
   ]
 }
