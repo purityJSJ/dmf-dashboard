@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T11:38:04.246Z",
-  "totalCount": 9277,
-  "fetchedCount": 9277,
+  "generatedAt": "2026-12-15T17:42:27.852Z",
+  "totalCount": 9278,
+  "fetchedCount": 9278,
   "summary": {
     "uniqueCompanies": 446,
     "uniqueCountries": 49,
@@ -54,11 +54,11 @@
       },
       {
         "name": "중국",
-        "count": 2956
+        "count": 2957
       },
       {
         "name": "대한민국",
-        "count": 1313
+        "count": 1314
       },
       {
         "name": "이탈리아",
@@ -90,6 +90,17 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "238-12-ND",
+        "INGR_KOR_NAME": "에독사반토실산염수화물",
+        "ENTP_NAME": "(주)엔지켐생명과학",
+        "MNFCTR_NAME": "(주)엔지켐생명과학,Inner Mongolia Jingdong Pharmaceutical Co., LTD.",
+        "MNFCTR_PLACE": "충청북도 제천시",
+        "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
+        "DMF_PERMIT_DATE": "2026-12-14",
+        "BIZRNO": "3148127038",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "20250116-210-J-1742(2)",
         "INGR_KOR_NAME": "린코마이신염산염수화물",
@@ -297,17 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-03",
         "BIZRNO": "4628702473",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "수812-39-ND",
-        "INGR_KOR_NAME": "보노프라잔푸마르산염",
-        "ENTP_NAME": "엠피크코리아(주)",
-        "MNFCTR_NAME": "Neuland Laboratories Limited",
-        "MNFCTR_PLACE": "Unit-I, Sy. No. 347, 473, 474, 490/2, Veerabhadraswamy Temple Road, Bonthapally Village, Gummadidala Mandal, Sangareddy District-502313, Telangana State, India.",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-03",
-        "BIZRNO": "8748801320",
         "NOTICE_CODE": "신물질"
       }
     ]
@@ -56263,7 +56263,7 @@
       "DMF_PERMIT_NO": "20210520-209-J-996",
       "INGR_KOR_NAME": "미조리빈",
       "ENTP_NAME": "(주)종근당",
-      "MNFCTR_NAME": "Asahi Kasei Pharma Corporation, Pharmaceuticals Production & Technology Center",
+      "MNFCTR_NAME": "Nagase Diagnostics Co., Ltd. Ohito Pharmaceuticals Plant",
       "MNFCTR_PLACE": "632-1 Mifuku, Izunokuni-shi, Shizuoka, Japan",
       "MANUF_COUNTRY_CODE_NM": "일본",
       "DMF_PERMIT_DATE": "2021-05-20",
@@ -102359,6 +102359,17 @@
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "2018644250",
       "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "238-12-ND",
+      "INGR_KOR_NAME": "에독사반토실산염수화물",
+      "ENTP_NAME": "(주)엔지켐생명과학",
+      "MNFCTR_NAME": "(주)엔지켐생명과학,Inner Mongolia Jingdong Pharmaceutical Co., LTD.",
+      "MNFCTR_PLACE": "충청북도 제천시",
+      "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
+      "DMF_PERMIT_DATE": "2026-12-14",
+      "BIZRNO": "3148127038",
+      "NOTICE_CODE": ""
     }
   ]
 }
