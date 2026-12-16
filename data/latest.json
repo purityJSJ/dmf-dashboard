@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T17:42:27.852Z",
-  "totalCount": 9278,
-  "fetchedCount": 9278,
+  "generatedAt": "2026-12-16T10:38:00.061Z",
+  "totalCount": 9283,
+  "fetchedCount": 9283,
   "summary": {
     "uniqueCompanies": 446,
     "uniqueCountries": 49,
@@ -50,11 +50,11 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 3777
+        "count": 3778
       },
       {
         "name": "중국",
-        "count": 2957
+        "count": 2962
       },
       {
         "name": "대한민국",
@@ -74,7 +74,7 @@
       },
       {
         "name": "일본",
-        "count": 181
+        "count": 182
       },
       {
         "name": "스위스",
@@ -91,6 +91,61 @@
     ],
     "recent": [
       {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "덱시부프로펜 디.씨.",
+        "ENTP_NAME": "(주)오트란팜코리아",
+        "MNFCTR_NAME": "Suzhou No.4 Pharmaceutical Factory Co., Ltd.,Shandong Xinhua Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 2, Haixin Road, Haiyu Town, Changshu City, Jiangsu Province, China,East Chemical Zone of Zibo High & New Technology Development Zone, Zibo, Shandong, 255075, P.R. China",
+        "MANUF_COUNTRY_CODE_NM": "중국,중국",
+        "DMF_PERMIT_DATE": "2026-12-15",
+        "BIZRNO": "1778600833",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": null,
+        "INGR_KOR_NAME": "발사르탄",
+        "ENTP_NAME": "주식회사엠바이오",
+        "MNFCTR_NAME": "Anhui Menovo Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 125 and No. 202, Zhongshan Road, Economic Development Zone, Guangde City, Xuancheng City, 242299, Anhui Province, China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-15",
+        "BIZRNO": "3738802369",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261215-209-J-2345",
+        "INGR_KOR_NAME": "발라시클로비르염산염",
+        "ENTP_NAME": "(주)유피아이코리아앤코",
+        "MNFCTR_NAME": "Zhejiang Charioteer Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "Tongyuanxi, Dazhan, Xianju, Zhejiang Province, 317321, P.R. China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-15",
+        "BIZRNO": "7808703443",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "수21-44-ND",
+        "INGR_KOR_NAME": "벰페도익산",
+        "ENTP_NAME": "이성인터내쇼날(주)",
+        "MNFCTR_NAME": "Honour Lab Limited Unit-III",
+        "MNFCTR_PLACE": "Plot No.4, Hetero Infrastructure SEZ Ltd, N.Narasapuram Village, Nakkapalli Mandal, Anakapalli District - 531 081, Andhra Pradesh, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-15",
+        "BIZRNO": "2148880203",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20261215-135-H-481-53",
+        "INGR_KOR_NAME": "발사르탄이나트륨",
+        "ENTP_NAME": "후성바이오주식회사",
+        "MNFCTR_NAME": "Zhuhai Rundu Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No.6, North Airport Road, Sanzao Town, Jinwan District, Zhuhai, Guangdong, 519041, P.R. China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-15",
+        "BIZRNO": "2228701895",
+        "NOTICE_CODE": ""
+      },
+      {
         "DMF_PERMIT_NO": "238-12-ND",
         "INGR_KOR_NAME": "에독사반토실산염수화물",
         "ENTP_NAME": "(주)엔지켐생명과학",
@@ -99,7 +154,7 @@
         "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
         "DMF_PERMIT_DATE": "2026-12-14",
         "BIZRNO": "3148127038",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "신물질"
       },
       {
         "DMF_PERMIT_NO": "20250116-210-J-1742(2)",
@@ -253,61 +308,6 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-07",
         "BIZRNO": "2148880203",
-        "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20261204-209-J-2336",
-        "INGR_KOR_NAME": "사르포그렐레이트염산염",
-        "ENTP_NAME": "(주)파마피아",
-        "MNFCTR_NAME": "Minsheng Group Shaoxing Pharmaceutical Co., Ltd.",
-        "MNFCTR_PLACE": "No.315 Tanggong Road, Paojiang Industrial Zone, Shaoxing City, Zhejiang Province",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-04",
-        "BIZRNO": "2158631491",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261204-172-I-776-29",
-        "INGR_KOR_NAME": "쿠에티아핀푸마르산염",
-        "ENTP_NAME": "(주)휴시드",
-        "MNFCTR_NAME": "Zenji Pharmaceuticals (Rizhao) Ltd.",
-        "MNFCTR_PLACE": "No.99, Kaohsiung Road, Rizhao, Shandong, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-04",
-        "BIZRNO": "2158676130",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261203-211-J-2351",
-        "INGR_KOR_NAME": "사카로마이세스보울라르디균",
-        "ENTP_NAME": "주식회사반센 ",
-        "MNFCTR_NAME": "Sanzyme Biologics Private Limited",
-        "MNFCTR_PLACE": "Plot Nos. 19 to 22, Sy. No's.  321/1,11,12,13 & 276 & 277, Biotech Park, Phase-III, Genome Valley, Karakapatla(Village), Markook District – Siddipet, State – Telengana, 502281, India ",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-03",
-        "BIZRNO": "8318600766",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20261203-209-J-2324",
-        "INGR_KOR_NAME": "탐스로신염산염",
-        "ENTP_NAME": "케미팜주식회사",
-        "MNFCTR_NAME": "EVEREST ORGANICS LIMITED",
-        "MNFCTR_PLACE": "AROOR VILLAGE, SADASIVAPET MANDAL, SANGAREDDY DISTRICT, PINCODE 502291, TELANGANA STATE, INDIA",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-12-03",
-        "BIZRNO": "1248724013",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "수6191-1-ND(2)",
-        "INGR_KOR_NAME": "비베그론",
-        "ENTP_NAME": "(주)이큐바이오",
-        "MNFCTR_NAME": "Porton Pharma Solutions Ltd.",
-        "MNFCTR_PLACE": "1 Fine Chemical Zone, Chongqing Chemical Industry Park, Changshou, Chongqing 401221, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-12-03",
-        "BIZRNO": "4628702473",
         "NOTICE_CODE": "신물질"
       }
     ]
@@ -8644,7 +8644,7 @@
       "DMF_PERMIT_NO": "21-5-ND",
       "INGR_KOR_NAME": "엔테카비르",
       "ENTP_NAME": "제일약품(주)",
-      "MNFCTR_NAME": "제일약품(주),[제2법 조품제조원]Lianyungang Guike Pharmaceutical Co.,Ltd.",
+      "MNFCTR_NAME": "제일약품(주),Lianyungang Guike Pharmaceutical Co., Ltd.",
       "MNFCTR_PLACE": "경기도 용인시 처인구",
       "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
       "DMF_PERMIT_DATE": "2011-04-29",
@@ -20096,7 +20096,7 @@
       "INGR_KOR_NAME": "토피라메이트",
       "ENTP_NAME": "알보젠코리아(주)",
       "MNFCTR_NAME": "Sun Pharmaceutical Industries Ltd.",
-      "MNFCTR_PLACE": "Plot No. 25, Phase - IV, GIDC Industrial Estate, Panoli -394 116, District Bharuch, Gujarat, India",
+      "MNFCTR_PLACE": "Plot No. 24/2 & 25, Phase-IV, G.I.D.C, Industrial Zone, AT & POST. Panoli-394116, Dist. - Bharuch, Gujarat state, INDIA",
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2013-07-12",
       "BIZRNO": "2158121950",
@@ -50884,9 +50884,9 @@
       "DMF_PERMIT_NO": "1394-2-ND",
       "INGR_KOR_NAME": "히알루론산나트륨",
       "ENTP_NAME": "(주)유영제약",
-      "MNFCTR_NAME": "(주)유영제약,[ ‘히알루론산나트륨’ 제조소]신풍제약(주)",
+      "MNFCTR_NAME": "(주)유영제약,[ ‘히알루론산나트륨’ 제조소]신풍제약(주),Kikkoman Biochemifa Company(Kamogawa Plant)",
       "MNFCTR_PLACE": "경기도 안산시 단원구",
-      "MANUF_COUNTRY_CODE_NM": "대한민국,대한민국",
+      "MANUF_COUNTRY_CODE_NM": "대한민국,대한민국,일본",
       "DMF_PERMIT_DATE": "2020-10-30",
       "BIZRNO": "3018109728",
       "NOTICE_CODE": "신물질"
@@ -64181,7 +64181,7 @@
     },
     {
       "DMF_PERMIT_NO": "20220425-209-J-1225",
-      "INGR_KOR_NAME": "레플루노미드",
+      "INGR_KOR_NAME": "레플루노미드(미분화)",
       "ENTP_NAME": "주식회사지맥스파마켐",
       "MNFCTR_NAME": "Alembic Pharmaceuticals Limited(API Division Panelav)",
       "MNFCTR_PLACE": "AT-Panelav, Tal-Halol, City. Panelav, Dist.-Panchmahal, Gujarat State, India",
@@ -102369,6 +102369,61 @@
       "MANUF_COUNTRY_CODE_NM": "대한민국,중국",
       "DMF_PERMIT_DATE": "2026-12-14",
       "BIZRNO": "3148127038",
+      "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": "20261215-135-H-481-53",
+      "INGR_KOR_NAME": "발사르탄이나트륨",
+      "ENTP_NAME": "후성바이오주식회사",
+      "MNFCTR_NAME": "Zhuhai Rundu Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No.6, North Airport Road, Sanzao Town, Jinwan District, Zhuhai, Guangdong, 519041, P.R. China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-15",
+      "BIZRNO": "2228701895",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "수21-44-ND",
+      "INGR_KOR_NAME": "벰페도익산",
+      "ENTP_NAME": "이성인터내쇼날(주)",
+      "MNFCTR_NAME": "Honour Lab Limited Unit-III",
+      "MNFCTR_PLACE": "Plot No.4, Hetero Infrastructure SEZ Ltd, N.Narasapuram Village, Nakkapalli Mandal, Anakapalli District - 531 081, Andhra Pradesh, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-15",
+      "BIZRNO": "2148880203",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261215-209-J-2345",
+      "INGR_KOR_NAME": "발라시클로비르염산염",
+      "ENTP_NAME": "(주)유피아이코리아앤코",
+      "MNFCTR_NAME": "Zhejiang Charioteer Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "Tongyuanxi, Dazhan, Xianju, Zhejiang Province, 317321, P.R. China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-15",
+      "BIZRNO": "7808703443",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "발사르탄",
+      "ENTP_NAME": "주식회사엠바이오",
+      "MNFCTR_NAME": "Anhui Menovo Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 125 and No. 202, Zhongshan Road, Economic Development Zone, Guangde City, Xuancheng City, 242299, Anhui Province, China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-15",
+      "BIZRNO": "3738802369",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": null,
+      "INGR_KOR_NAME": "덱시부프로펜 디.씨.",
+      "ENTP_NAME": "(주)오트란팜코리아",
+      "MNFCTR_NAME": "Suzhou No.4 Pharmaceutical Factory Co., Ltd.,Shandong Xinhua Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 2, Haixin Road, Haiyu Town, Changshu City, Jiangsu Province, China,East Chemical Zone of Zibo High & New Technology Development Zone, Zibo, Shandong, 255075, P.R. China",
+      "MANUF_COUNTRY_CODE_NM": "중국,중국",
+      "DMF_PERMIT_DATE": "2026-12-15",
+      "BIZRNO": "1778600833",
       "NOTICE_CODE": ""
     }
   ]
